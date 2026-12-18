@@ -1,4 +1,9 @@
-@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@500;600;700&display=swap');
+@font-face{font-family:'Orbitron';font-weight:400;font-display:swap;src:url('../fonts/orbitron-latin-400-normal.woff2') format('woff2')}
+@font-face{font-family:'Orbitron';font-weight:700;font-display:swap;src:url('../fonts/orbitron-latin-700-normal.woff2') format('woff2')}
+@font-face{font-family:'Orbitron';font-weight:900;font-display:swap;src:url('../fonts/orbitron-latin-900-normal.woff2') format('woff2')}
+@font-face{font-family:'Rajdhani';font-weight:500;font-display:swap;src:url('../fonts/rajdhani-latin-500-normal.woff2') format('woff2')}
+@font-face{font-family:'Rajdhani';font-weight:600;font-display:swap;src:url('../fonts/rajdhani-latin-600-normal.woff2') format('woff2')}
+@font-face{font-family:'Rajdhani';font-weight:700;font-display:swap;src:url('../fonts/rajdhani-latin-700-normal.woff2') format('woff2')}
 
 :root {
   --bg: #060817;
@@ -801,3 +806,5 @@ input[type='text']:focus {
     display: none;
   }
 }
+
+.legal-foot{margin:14px auto 0;text-align:center;font-size:.8rem;opacity:.7;letter-spacing:.04em}.legal-foot a{color:inherit}

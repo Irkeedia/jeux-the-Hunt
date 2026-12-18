@@ -1,10 +1,17 @@
-const CACHE = 'the-hunt-v7';
+const CACHE = 'the-hunt-v8';
 
 const ASSETS = [
   './',
   './index.html',
   './manifest.webmanifest',
   './css/styles.css',
+  './mentions-legales.html',
+  './fonts/orbitron-latin-400-normal.woff2',
+  './fonts/orbitron-latin-700-normal.woff2',
+  './fonts/orbitron-latin-900-normal.woff2',
+  './fonts/rajdhani-latin-500-normal.woff2',
+  './fonts/rajdhani-latin-600-normal.woff2',
+  './fonts/rajdhani-latin-700-normal.woff2',
   './js/main.js',
   './js/game.js',
   './js/render.js',
